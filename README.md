@@ -2,13 +2,13 @@
 
 A small demo project.
 
-## Instalation
+## Installation
 
 ```bash
-npm instal
+npm install
 ```
 
-## Useage
+## Usage
 
 Run the main script:
 
@@ -16,6 +16,6 @@ Run the main script:
 node index.js
 ```
 
-## Contribuing
+## Contributing
 
 Pull requests are welcome!
